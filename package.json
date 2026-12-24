@@ -1,6 +1,6 @@
 {
   "name": "maximo-76-oslc-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "io.github.Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server",
   "description": "MCP server for IBM Maximo 7.6 (OSLC REST): work orders, assets, PMs, labor, inventory, purchasing.",
   "author": "Ravi Kumar Rajapudi",
