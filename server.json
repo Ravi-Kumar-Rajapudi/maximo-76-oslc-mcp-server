@@ -1,0 +1,60 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server",
+  "title": "Maximo 7.6 (OSLC) MCP Server",
+  "description": "MCP server for IBM Maximo 7.6 via the OSLC REST API: work orders, assets, PMs, labor, inventory, purchasing.",
+  "repository": {
+    "url": "https://github.com/Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "maximo-76-oslc-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MAXIMO_URL",
+          "description": "Maximo base URL, e.g. https://maximo.example.com (host and optional port, no /maximo path)",
+          "isRequired": true
+        },
+        {
+          "name": "MAXIMO_AUTH",
+          "description": "Auth mode: maxauth (default), basic, or apikey",
+          "isRequired": false
+        },
+        {
+          "name": "MAXIMO_USER",
+          "description": "Maximo user name (maxauth/basic)",
+          "isRequired": false
+        },
+        {
+          "name": "MAXIMO_PASSWORD",
+          "description": "Maximo password (maxauth/basic)",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "MAXIMO_API_KEY",
+          "description": "API key (apikey mode, Maximo 7.6.1+)",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "MAXIMO_API_PATH",
+          "description": "REST path: oslc (default) or api",
+          "isRequired": false
+        },
+        {
+          "name": "MAXIMO_ALLOW_WRITES",
+          "description": "Set to true to enable create/update tools (default false)",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

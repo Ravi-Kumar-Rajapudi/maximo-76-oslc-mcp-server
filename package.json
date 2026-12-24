@@ -1,0 +1,53 @@
+{
+  "name": "maximo-76-oslc-mcp-server",
+  "version": "1.0.0",
+  "mcpName": "io.github.Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server",
+  "description": "MCP server for IBM Maximo 7.6 (OSLC REST): work orders, assets, PMs, labor, inventory, purchasing.",
+  "author": "Ravi Kumar Rajapudi",
+  "license": "MIT",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "maximo-76-oslc-mcp-server": "build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server.git"
+  },
+  "homepage": "https://github.com/Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "maximo",
+    "maximo-7.6",
+    "ibm",
+    "oslc",
+    "eam",
+    "maintenance"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

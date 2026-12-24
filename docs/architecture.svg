@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" width="1100" height="340" role="img" aria-label="Architecture: AI client to MCP server to Maximo REST API">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#475569"/>
+    </marker>
+    <style>
+      .box{fill:#f8fafc;stroke:#1b6ca8;stroke-width:2.5}
+      .srv{fill:#e8f3fc;stroke:#0f2b46;stroke-width:3}
+      .t{font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:19px;fill:#0f172a;text-anchor:middle}
+      .s{font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:14px;fill:#475569;text-anchor:middle}
+      .h{font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:21px;font-weight:700;fill:#0f2b46;text-anchor:middle}
+      .ln{stroke:#475569;stroke-width:2.5;fill:none}
+    </style>
+  </defs>
+  <rect width="1100" height="340" fill="#ffffff"/>
+  <rect class="box" x="30" y="90" width="240" height="160" rx="14"/>
+  <text class="h" x="150" y="130">AI client</text>
+  <text class="t" x="150" y="165">Claude, VS Code,</text>
+  <text class="t" x="150" y="190">GitHub Copilot, ...</text>
+  <text class="s" x="150" y="225">MCP client</text>
+
+  <rect class="srv" x="410" y="60" width="280" height="220" rx="14"/>
+  <text class="h" x="550" y="100">Maximo 7.6 MCP Server</text>
+  <text class="t" x="550" y="138">15 tools (zod-validated)</text>
+  <text class="t" x="550" y="165">Read / write guard</text>
+  <text class="t" x="550" y="192">OSLC query builder</text>
+  <text class="t" x="550" y="219">Auth from env</text>
+  <text class="s" x="550" y="255">stdio  or  Streamable HTTP</text>
+
+  <rect class="box" x="830" y="90" width="240" height="160" rx="14"/>
+  <text class="h" x="950" y="130">IBM Maximo</text>
+  <text class="t" x="950" y="165">Maximo 7.6</text>
+  <text class="t" x="950" y="190">OSLC REST API</text>
+  <text class="s" x="950" y="225">/maximo/oslc/os/...</text>
+
+  <path class="ln" d="M270 160H405" marker-end="url(#a)" marker-start="url(#a)"/>
+  <path class="ln" d="M690 160H825" marker-end="url(#a)" marker-start="url(#a)"/>
+  <text class="s" x="338" y="148">MCP (JSON-RPC)</text>
+  <text class="s" x="758" y="148">HTTPS + auth header</text>
+</svg>
