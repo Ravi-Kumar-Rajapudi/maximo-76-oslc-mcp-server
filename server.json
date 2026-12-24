@@ -2,17 +2,17 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server",
   "title": "Maximo 7.6 (OSLC) MCP Server",
-  "description": "MCP server for IBM Maximo 7.6 via the OSLC REST API: work orders, assets, PMs, labor, inventory, purchasing.",
+  "description": "MCP server for IBM Maximo 7.6 (OSLC): work orders, assets, PMs, labor, inventory, purchasing.",
   "repository": {
     "url": "https://github.com/Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "maximo-76-oslc-mcp-server",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       },
