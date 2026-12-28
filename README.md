@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/ravi-kumar-rajapudi-maximo-76-oslc-mcp-server-w3jf98?v=29bcff59f670320982d3993947d2de92)](https://m8ven.ai/mcp/ravi-kumar-rajapudi-maximo-76-oslc-mcp-server-w3jf98?s=readme)
+
 <p align="center">
   <img src="docs/banner.svg" alt="Maximo 7.6 (OSLC) MCP Server" width="100%">
 </p>
@@ -438,8 +440,6 @@ flowchart LR
     E --> F["mcp-publisher publish"]
     F --> G["Listed in MCP Registry"]
 ```
-
-[![M8ven Score](https://m8ven.ai/badge/mcp/ravi-kumar-rajapudi-maximo-76-oslc-mcp-server-w3jf98?v=29bcff59f670320982d3993947d2de92)](https://m8ven.ai/mcp/ravi-kumar-rajapudi-maximo-76-oslc-mcp-server-w3jf98?s=readme)
 
 ## Roadmap
 
