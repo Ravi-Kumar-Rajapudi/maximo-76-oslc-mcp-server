@@ -439,6 +439,8 @@ flowchart LR
     F --> G["Listed in MCP Registry"]
 ```
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/ravi-kumar-rajapudi-maximo-76-oslc-mcp-server-w3jf98?v=29bcff59f670320982d3993947d2de92)](https://m8ven.ai/mcp/ravi-kumar-rajapudi-maximo-76-oslc-mcp-server-w3jf98?s=readme)
+
 ## Roadmap
 
 - [ ] Tests against a Maximo 7.6 test system
