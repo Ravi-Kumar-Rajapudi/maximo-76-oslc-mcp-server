@@ -9,8 +9,7 @@
   <img alt="Maximo" src="https://img.shields.io/badge/Maximo-7.6.x-1b6ca8">
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D18-339933">
   <img alt="Status" src="https://img.shields.io/badge/status-experimental-orange">
-  <img alt="Status" src="https://m8ven.ai/mcp/ravi-kumar-rajapudi-maximo-76-oslc-mcp-server-w3jf98?s=readme">
-</p>
+  </p>
 
 # Maximo 7.6 (OSLC) MCP Server
 
